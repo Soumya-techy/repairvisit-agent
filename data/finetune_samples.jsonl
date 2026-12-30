@@ -1,1 +1,10 @@
-
+{"input": "AC thanda nahi kar raha, Sharma ji ki dukaan ke paas, dopahar ke baad aa jana", "output": {"problem": "AC not cooling", "landmark": "near Sharma shop", "slot": "afternoon"}}
+{"input": "Geyser water is not heating, near City Mall gate, evening slot please", "output": {"problem": "geyser not heating water", "landmark": "near City Mall gate", "slot": "evening"}}
+{"input": "Washing machine se paani leak ho raha hai, mandir ke peeche, subah aa jana", "output": {"problem": "washing machine leaking water", "landmark": "behind the temple", "slot": "morning"}}
+{"input": "Fridge cooling band hai, bus stand ke saamne, 12 baje ke aas paas", "output": {"problem": "fridge not cooling", "landmark": "opposite bus stand", "slot": "12:00"}}
+{"input": "Microwave spark kar raha hai, jalne ki smell hai, turant bhejo, colony gate ke paas", "output": {"problem": "microwave sparking with burning smell", "landmark": "near colony gate", "slot": "urgent"}}
+{"input": "AC se paani tapak raha hai, school ke saamne wala ghar, subah 10 baje theek hai", "output": {"problem": "AC leaking water", "landmark": "house opposite the school", "slot": "10:00"}}
+{"input": "Machine band ho gayi hai, kabhi bhi aa jana lunch ke baad shayad", "output": {"problem": "washing machine stopped working", "landmark": null, "slot": "vague"}}
+{"input": "Geyser se awaaz aa rahi hai, park ke bagal mein, shaam ko 4 baje", "output": {"problem": "geyser making noise", "landmark": "beside the park", "slot": "16:00"}}
+{"input": "AC remote kaam nahi kar raha, hospital road par, dopahar 2 baje", "output": {"problem": "AC remote not working", "landmark": "on Hospital Road", "slot": "14:00"}}
+{"input": "Fridge door seal loose hai, railway station ke paas, kal subah", "output": {"problem": "fridge door seal loose", "landmark": "near railway station", "slot": "tomorrow morning"}}

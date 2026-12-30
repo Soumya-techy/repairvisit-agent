@@ -1,7 +1,234 @@
 {
-  "customers": [],
-  "visits": [],
-  "technicians": [],
-  "waiting_list": []
+  "customers": [
+    {
+      "id": "C1",
+      "name": "Anita Sharma",
+      "visit_id": "V1"
+    },
+    {
+      "id": "C2",
+      "name": "Rohit Verma",
+      "visit_id": "V2"
+    },
+    {
+      "id": "C3",
+      "name": "Priya Singh",
+      "visit_id": "V3"
+    },
+    {
+      "id": "C4",
+      "name": "Karan Mehta",
+      "visit_id": "V4"
+    },
+    {
+      "id": "C5",
+      "name": "Neha Gupta",
+      "visit_id": "V5"
+    },
+    {
+      "id": "C6",
+      "name": "Arjun Patel",
+      "visit_id": "V6"
+    },
+    {
+      "id": "C7",
+      "name": "Sana Khan",
+      "visit_id": "V7"
+    },
+    {
+      "id": "C8",
+      "name": "Vikram Rao",
+      "visit_id": "V8"
+    },
+    {
+      "id": "C9",
+      "name": "Deepak Joshi",
+      "visit_id": "V9"
+    },
+    {
+      "id": "C10",
+      "name": "Meera Nair",
+      "visit_id": "V10"
+    }
+  ],
+  "visits": [
+    {
+      "appliance": "AC",
+      "covers": "confirm + Hindi detail extraction",
+      "customer": "Anita Sharma",
+      "id": "V1",
+      "simulated_input": {
+        "detail_text": "AC thanda nahi kar raha, Sharma ji ki dukaan ke paas, dopahar ke baad aa jana",
+        "key": "1"
+      },
+      "slot": "10:00"
+    },
+    {
+      "appliance": "washing_machine",
+      "covers": "cancel -> waitlist fill",
+      "customer": "Rohit Verma",
+      "id": "V2",
+      "simulated_input": {
+        "key": "2"
+      },
+      "slot": "10:00"
+    },
+    {
+      "appliance": "geyser",
+      "covers": "reschedule + English detail extraction",
+      "customer": "Priya Singh",
+      "id": "V3",
+      "simulated_input": {
+        "detail_text": "Geyser water is not heating, near City Mall gate, evening slot please",
+        "key": "3"
+      },
+      "slot": "12:00"
+    },
+    {
+      "appliance": "fridge",
+      "covers": "wrong key saved, no crash",
+      "customer": "Karan Mehta",
+      "id": "V4",
+      "simulated_input": {
+        "key": "7"
+      },
+      "slot": "12:00"
+    },
+    {
+      "appliance": "AC",
+      "covers": "no answer saved",
+      "customer": "Neha Gupta",
+      "id": "V5",
+      "simulated_input": {
+        "key": null
+      },
+      "slot": "14:00"
+    },
+    {
+      "appliance": "microwave",
+      "covers": "urgent burning smell -> human handoff",
+      "customer": "Arjun Patel",
+      "id": "V6",
+      "simulated_input": {
+        "detail_text": "Microwave se jalne ki smell aa rahi hai, spark bhi hua, turant bhejo",
+        "key": "1"
+      },
+      "slot": "14:00"
+    },
+    {
+      "appliance": "washing_machine",
+      "covers": "vague timing -> human handoff",
+      "customer": "Sana Khan",
+      "id": "V7",
+      "simulated_input": {
+        "detail_text": "Machine band ho gayi hai, kabhi bhi aa jana lunch ke baad shayad",
+        "key": "1"
+      },
+      "slot": "16:00"
+    },
+    {
+      "appliance": "AC",
+      "covers": "unknown exact cost -> RAG must not hallucinate, human handoff",
+      "customer": "Vikram Rao",
+      "id": "V8",
+      "simulated_input": {
+        "detail_text": "AC gas refill ka exact cost kitna hoga, pehle batao phir confirm karunga",
+        "key": "1"
+      },
+      "slot": "16:00"
+    },
+    {
+      "appliance": "fridge",
+      "covers": "opt-out respected, do-not-call",
+      "customer": "Deepak Joshi",
+      "id": "V9",
+      "simulated_input": {
+        "detail_text": "Do not call me again",
+        "key": "2"
+      },
+      "slot": "10:00"
+    },
+    {
+      "appliance": "AC",
+      "covers": "clean confirm, straightforward assignment",
+      "customer": "Meera Nair",
+      "id": "V10",
+      "simulated_input": {
+        "detail_text": "AC se paani tapak raha hai, school ke saamne wala ghar, subah 10 baje theek hai",
+        "key": "1"
+      },
+      "slot": "12:00"
+    }
+  ],
+  "technicians": [
+    {
+      "id": "T1",
+      "name": "Ramesh Kumar",
+      "skills": [
+        "AC",
+        "fridge"
+      ],
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00"
+      ]
+    },
+    {
+      "id": "T2",
+      "name": "Imran Sheikh",
+      "skills": [
+        "washing_machine",
+        "geyser"
+      ],
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00"
+      ]
+    },
+    {
+      "id": "T3",
+      "name": "Sunil Yadav",
+      "skills": [
+        "AC",
+        "washing_machine",
+        "microwave"
+      ],
+      "slots": [
+        "10:00",
+        "12:00",
+        "14:00",
+        "16:00"
+      ]
+    }
+  ],
+  "waiting_list": [
+    {
+      "appliance": "washing_machine",
+      "customer": "Farhan Ali",
+      "id": "W1",
+      "preferred_slot": "10:00"
+    },
+    {
+      "appliance": "AC",
+      "customer": "Kavita Mishra",
+      "id": "W2",
+      "preferred_slot": "12:00"
+    },
+    {
+      "appliance": "geyser",
+      "customer": "Nikhil Bose",
+      "id": "W3",
+      "preferred_slot": "14:00"
+    },
+    {
+      "appliance": "fridge",
+      "customer": "Ritu Malhotra",
+      "id": "W4",
+      "preferred_slot": "16:00"
+    }
+  ]
 }
-
